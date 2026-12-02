@@ -1,0 +1,19 @@
+{
+  "disease": "Stroke",
+  "best_model": "Gaussian Naive Bayes",
+  "selection_metric": "F1 Score",
+  "threshold": 0.9999999781012898,
+  "classes": [
+    "No Stroke",
+    "Stroke"
+  ],
+  "n_features": 19,
+  "test_metrics": {
+    "Accuracy": 0.901174168297456,
+    "Precision": 0.18518518518518517,
+    "Recall": 0.3,
+    "F1 Score": 0.22900763358778625,
+    "ROC-AUC": 0.7884156378600823,
+    "MCC": 0.18533337899548996
+  }
+}

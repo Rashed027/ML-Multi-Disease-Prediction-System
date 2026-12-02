@@ -1,0 +1,19 @@
+{
+  "disease": "Diabetes",
+  "best_model": "XGBoost",
+  "selection_metric": "Accuracy",
+  "threshold": 0.5,
+  "classes": [
+    "No Diabetes",
+    "Diabetes"
+  ],
+  "n_features": 8,
+  "test_metrics": {
+    "Accuracy": 0.7597402597402597,
+    "Precision": 0.673469387755102,
+    "Recall": 0.6111111111111112,
+    "F1 Score": 0.6407766990291263,
+    "ROC-AUC": 0.829074074074074,
+    "MCC": 0.4621550622759656
+  }
+}

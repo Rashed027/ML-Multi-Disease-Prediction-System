@@ -1,0 +1,19 @@
+{
+  "disease": "Heart Disease",
+  "best_model": "Support Vector Machine",
+  "selection_metric": "Accuracy",
+  "threshold": 0.5,
+  "classes": [
+    "No Disease",
+    "Disease"
+  ],
+  "n_features": 13,
+  "test_metrics": {
+    "Accuracy": 0.8360655737704918,
+    "Precision": 0.7948717948717948,
+    "Recall": 0.9393939393939394,
+    "F1 Score": 0.8611111111111112,
+    "ROC-AUC": 0.8809523809523809,
+    "MCC": 0.678355435247432
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "disease": "Breast Cancer",
+  "best_model": "Extra Trees",
+  "selection_metric": "Accuracy",
+  "threshold": 0.5,
+  "classes": [
+    "Benign",
+    "Malignant"
+  ],
+  "n_features": 30,
+  "test_metrics": {
+    "Accuracy": 0.9824561403508771,
+    "Precision": 1.0,
+    "Recall": 0.9523809523809523,
+    "F1 Score": 0.975609756097561,
+    "ROC-AUC": 0.9986772486772487,
+    "MCC": 0.962621902223779
+  }
+}

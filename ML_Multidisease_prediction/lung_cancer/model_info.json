@@ -1,0 +1,19 @@
+{
+  "disease": "Lung Cancer",
+  "best_model": "CatBoost",
+  "selection_metric": "Accuracy",
+  "threshold": 0.5,
+  "classes": [
+    "No Lung Cancer",
+    "Lung Cancer"
+  ],
+  "n_features": 15,
+  "test_metrics": {
+    "Accuracy": 0.9354838709677419,
+    "Precision": 0.9807692307692307,
+    "Recall": 0.9444444444444444,
+    "F1 Score": 0.9622641509433962,
+    "ROC-AUC": 0.9583333333333333,
+    "MCC": 0.7468952832242042
+  }
+}

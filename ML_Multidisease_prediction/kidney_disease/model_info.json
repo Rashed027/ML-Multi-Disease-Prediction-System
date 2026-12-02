@@ -1,0 +1,19 @@
+{
+  "disease": "Chronic Kidney Disease",
+  "best_model": "Random Forest",
+  "selection_metric": "Accuracy",
+  "threshold": 0.5,
+  "classes": [
+    "Not CKD",
+    "CKD"
+  ],
+  "n_features": 13,
+  "test_metrics": {
+    "Accuracy": 1.0,
+    "Precision": 1.0,
+    "Recall": 1.0,
+    "F1 Score": 1.0,
+    "ROC-AUC": 1.0,
+    "MCC": 1.0
+  }
+}

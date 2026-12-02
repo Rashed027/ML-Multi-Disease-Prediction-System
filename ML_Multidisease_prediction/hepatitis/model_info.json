@@ -1,0 +1,21 @@
+{
+  "disease": "Liver Disease (Hepatitis C)",
+  "best_model": "Gradient Boosting",
+  "selection_metric": "F1 Score",
+  "threshold": 0.5,
+  "classes": [
+    "Cirrhosis",
+    "Fibrosis",
+    "Healthy",
+    "Hepatitis"
+  ],
+  "n_features": 12,
+  "test_metrics": {
+    "Accuracy": 0.967741935483871,
+    "Precision": 0.9838709677419355,
+    "Recall": 0.967741935483871,
+    "F1 Score": 0.9714126554815254,
+    "ROC-AUC": 0.9880471380471381,
+    "MCC": 0.8611333834795012
+  }
+}
